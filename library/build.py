@@ -1031,6 +1031,11 @@ def featured_panel(where):
            ('<p class="lib-summary kn-week-why">%s</p>' % e(x["why"])) if x.get("why") else "", e(domain_of(x["url"])), )
         for x in FEATURED["items"] if x.get("url") and x.get("title"))
     intro = e(FEATURED.get("intro") or FEATURED_INTRO)
+    # Four picks sit two by two on a wide screen instead of three plus one on its own. Written into the page, not
+    # styles.css, so it needs no cache version change.
+    if sum(1 for x in FEATURED["items"] if x.get("url") and x.get("title")) == 4:
+        cards_html = ('<style>@media (min-width:860px){#this-week .kn-week-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>'
+                      + cards_html)
     hide = ('<script>(function(){var s=document.getElementById("this-week");if(!s)return;'
             'var w=new Date(s.getAttribute("data-week")+"T00:00:00+11:00").getTime();'
             'if(isNaN(w)||Date.now()-w>%d*864e5){s.hidden=true;var a=document.querySelector(\'a[href="#this-week"]\');if(a)a.hidden=true;}})();</script>' % (FEATURED_DAYS + 1))
