@@ -1,30 +1,48 @@
 {
- "week_of": "2026-11-23",
+ "week_of": "2026-11-30",
  "intro": "Three free pieces I think are worth your time this week, chosen from the Substacks I follow most closely. Each one opens on the writer's own Substack.",
  "items": [
+  {
+   "url": "https://vmnalex.substack.com/p/the-f2-mathematics-curriculum-update",
+   "title": "The F–2 Mathematics Curriculum Update",
+   "by": "Alex Blanksby (VIC Maths Notes)",
+   "why": "Alex Blanksby of VIC Maths Notes works through ACARA's revised F to 2 Mathematics curriculum strand by strand, noting what is clearer, what has moved and the errors that slipped through, including swapped definitions of the commutative and associative properties. Well worth a read before you start planning for next year."
+  },
+  {
+   "url": "https://tipsforteachers.substack.com/p/research-bite-86-the-impact-of-teacher",
+   "title": "Research Bite #86: Teacher humour, teaching quality and student learning",
+   "by": "Craig Barton (Tips for Teachers)",
+   "why": "Craig Barton breaks down a German experiment in which the same geography lesson was filmed with different kinds of humour. Jokes tied to the content lifted students' motivation and their sense of the relationship, while jokes at students' expense did clear harm, and his tips on planning a minute of on-topic humour are easy to try."
+  },
+  {
+   "url": "https://thenext30years.substack.com/p/skepticism-based-education",
+   "title": "Skepticism-Based Education",
+   "by": "Robert Pondiscio (The Next 30 Years)",
+   "why": "Robert Pondiscio picks up the closing question of Sold a Story's second season and turns it around, asking why we demand so much evidence for Direct Instruction yet so little for cherished ideas like minimally guided learning, constant differentiation and teaching transferable skills. A thoughtful prompt for any leadership team reflecting on what it believes about teaching."
+  }
+ ],
+ "archive": [
   {
    "url": "https://nataliewexler.substack.com/p/my-visit-to-alpha-school-part-1",
    "title": "My Visit to Alpha School (a three-part series)",
    "by": "Natalie Wexler (Minding the Gap)",
-   "why": "I've been following the Alpha School story with great interest, and this is the most thorough first-hand account I've read. Wexler visits the Austin campus, hears from Carl Hendrick on why technology may be the way to deliver well-sequenced, systematic instruction at scale, and weighs up the concerns too. Parts 2 and 3 are on her Substack.",
+   "week_of": "2026-11-23",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdfaaff5b-ab3e-4cfe-bb00-098ace6e65fe_1024x608.jpeg"
   },
   {
    "url": "https://carouselteachlearnlead.substack.com/p/no-notes-why-id-ban-copying-from",
    "title": "No Notes: Why I’d ban \"copying from the board\"",
    "by": "Adam Boxer (Carousel: Teaching, Learning, Leading)",
-   "why": "Adam Boxer makes a persuasive case that students copying notes from the board learn very little. He suggests handing out the notes and spending that time on questioning and practice instead, which would make a great conversation starter with your team before planning for next year.",
+   "week_of": "2026-11-23",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F215133be-d0e8-4923-a158-c79b4ea1f4bd_1500x1289.png"
   },
   {
    "url": "https://mutallyassuredinstruction.substack.com/p/observing-the-unobservable",
    "title": "Observing the unobservable",
    "by": "Shaun Brien",
-   "why": "Australian teacher Shaun Brien on why peer observation so often misses what expert teachers actually do. His practical suggestions, like agreeing on a focus before the lesson and tracking the rate and type of questions, are worth a look as you plan observations for next year.",
+   "week_of": "2026-11-23",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fed06a2a8-999c-476f-bf69-5c979ce2faff_1670x942.png"
-  }
- ],
- "archive": [
+  },
   {
    "url": "https://nataliewexler.substack.com/p/yes-writing-does-advance-thinking",
    "title": "Yes, Writing Does Advance Thinking",
