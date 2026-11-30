@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-11-28",
+ "last_scan": "2026-12-01",
  "note": "Kept by the regular library scan. feeds lists where each source was checked, passed_over lists links looked at and not proposed. Dedupe by title as well as link: the library lists Think Forward Educators webinars under their own site address, not YouTube. held_over lists items worth proposing that could not be fully checked; look at them again on the next run and then remove them.",
  "feeds": {
   "3-Star Learning Experiences": "https://3starlearningexperiences.wordpress.com/feed/",
@@ -78,7 +78,8 @@
   "InnerDrive Science of Learning (audio)": "https://anchor.fm/s/10ace0d64/podcast/rss",
   "Mr Barton Maths Podcast": "https://www.mrbartonmaths.com/blog/feed/",
   "Emina McLean blog": "https://www.eminamclean.com/blog-feed.xml",
-  "Structured Literacy Podcast episode pages": "https://www.buzzsprout.com/1987785/episodes/<id>-<slug> (the feed gives no link; take the enclosure address without .mp3; the page has a transcript)"
+  "Structured Literacy Podcast episode pages": "https://www.buzzsprout.com/1987785/episodes/<id>-<slug> (the feed gives no link; take the enclosure address without .mp3; the page has a transcript)",
+  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog/rss.xml (did not parse on 1 December 2026)"
  },
  "could_not_check": {
   "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026)",
@@ -89,11 +90,11 @@
   "Shanahan on Literacy": "feed did not parse",
   "Jamie Clark newsletter": "no feed found",
   "Peps Mccrea snacks": "feed did not parse",
-  "YouTube video pages": "blocked on 21, 24, 26 and 28 November 2026 (429), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript",
+  "YouTube video pages": "blocked on 21, 24, 26 and 28 November and 1 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript",
   "Five from Five site": "site returned an error on 19 November 2026",
   "Lifelong Literacy (Lyn Stone)": "feed read on 26 November 2026, nothing new since April",
-  "Teach Like a Champion blog": "feed read on 28 November 2026, nothing new since 1 November",
-  "Grattan": "site feed timed out on 28 November 2026"
+  "Teach Like a Champion blog": "feed read on 1 December 2026, nothing new since 1 November",
+  "Progressively Incorrect site": "episode page answered 429 (rate limit) on 1 December 2026 after the feed was read; the feed itself gives the show notes, transcript and audio"
  },
  "passed_over": [
   {
@@ -499,23 +500,71 @@
   {
    "url": "https://www.youtube.com/watch?v=K4-BZPfH60w",
    "why": "video copy of Chalk & Talk Ep 85, proposed under its podcast address"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/kieran-mackle/episodes/What-Makes-a-Curriculum-More-Than-a-List-of-Topics-e3t4m0r",
+   "why": "general curriculum discussion tied to the English curriculum consultation"
+  },
+  {
+   "url": "https://tipsforteachers.substack.com/p/research-bite-87-phone-free-schools",
+   "why": "phone bans, outside the library's scope"
+  },
+  {
+   "url": "https://hailihughes.substack.com/p/reimagining-teacher-placements-a",
+   "why": "initial teacher education placements, outside the library's scope"
+  },
+  {
+   "url": "https://hailihughes.substack.com/p/the-space-between",
+   "why": "personal reflection"
+  },
+  {
+   "url": "https://kyliehoey.substack.com/p/ghosts-of-students-past",
+   "why": "personal reflection"
+  },
+  {
+   "url": "https://fillingthepail.substack.com/p/jess-wilson-won-victoria-can-she",
+   "why": "political commentary on the Victorian election"
+  },
+  {
+   "url": "https://markrshinnphd.substack.com/p/musings-about-cultural-and-language",
+   "why": "background to the author's forthcoming assessment product"
+  },
+  {
+   "url": "https://marymyatt.substack.com/p/curriculum-as-craft-not-compliance",
+   "why": "short newsletter update"
+  },
+  {
+   "url": "https://teacherhead.com/2026/11/29/commitment-to-change-overcoming-pd-inertia-a-common-issue-in-improving-teaching-and-learning/",
+   "why": "blog copy of the Tom Sherrington Substack post, proposed under its Substack address"
+  },
+  {
+   "url": "https://www.teachermagazine.com/au_en/articles/q-a-with-dylan-alcott-on-disability-week-2026-and-free-teacher-resources",
+   "why": "awareness week promotion"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/11/30/why-do-we-think-women-are-better-at-multitasking-than-men/",
+   "why": "outside the library's scope"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/11/28/why-are-more-young-people-struggling-with-their-mental-health-the-many-pieces-of-a-complex-puzzle/",
+   "why": "outside the library's scope"
   }
  ],
  "held_over": [
   {
    "url": "https://www.youtube.com/watch?v=uSsexJc0nfo",
    "title": "The Reading League: Language Science and Syntax, with Julie Van Dyke (19 November 2026)",
-   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run"
+   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December"
   },
   {
    "url": "https://www.youtube.com/watch?v=5POxxmwKquA",
    "title": "Reading Universe: Building a Simple Sentence (24 November 2026)",
-   "why": "likely classroom footage for Watch, but the YouTube page was blocked on 26 November and no readinguniverse.org page was found yet. Still blocked on 28 November. Check next run"
+   "why": "likely classroom footage for Watch, but the YouTube page was blocked on 26 November and no readinguniverse.org page was found yet. Still blocked on 28 November. Check next run. Still blocked on 1 December"
   },
   {
    "url": "https://www.youtube.com/watch?v=O-tRWBmRfq0",
    "title": "Reading Universe: Quick Look: Five Finger Retell (23 November 2026)",
-   "why": "likely classroom footage for Watch, but the YouTube page was blocked on 26 November and no readinguniverse.org page was found yet. Still blocked on 28 November. Check next run"
+   "why": "likely classroom footage for Watch, but the YouTube page was blocked on 26 November and no readinguniverse.org page was found yet. Still blocked on 28 November. Check next run. Still blocked on 1 December"
   }
  ]
 }
