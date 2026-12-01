@@ -522,6 +522,8 @@ def run_time(minutes):
     if minutes < 55:
         return "About %d minute%s" % (minutes, "" if minutes == 1 else "s")
     h, m = divmod(int(round(minutes / 5.0)) * 5, 60)
+    if not h:   # 55 to 57 minutes round down to 55: say so in minutes, not "0 hours 55 minutes"
+        return "About %d minutes" % m
     hours = "%d hour%s" % (h, "" if h == 1 else "s")
     return "About %s" % hours if not m else "About %s %d minutes" % (hours, m)
 
