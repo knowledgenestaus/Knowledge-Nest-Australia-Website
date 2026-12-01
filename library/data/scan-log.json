@@ -79,7 +79,8 @@
   "Mr Barton Maths Podcast": "https://www.mrbartonmaths.com/blog/feed/",
   "Emina McLean blog": "https://www.eminamclean.com/blog-feed.xml",
   "Structured Literacy Podcast episode pages": "https://www.buzzsprout.com/1987785/episodes/<id>-<slug> (the feed gives no link; take the enclosure address without .mp3; the page has a transcript)",
-  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog/rss.xml (did not parse on 1 December 2026)"
+  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog/rss.xml (did not parse on 1 December 2026)",
+  "Flourishing Podcast (MACS)": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCBbZOA06jNsWrsJYb2-M8A (video feed, latest 15; audio feed https://anchor.fm/s/10f484058/podcast/rss). Jo wants only the useful episodes: guest experts yes; MACS school spotlights, the RE curriculum episode and short clips passed over on 1 December 2026"
  },
  "could_not_check": {
   "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026)",
