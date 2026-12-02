@@ -4684,6 +4684,28 @@
    "audience": "Teachers",
    "region": "USA",
    "kind": "webinar"
+  },
+  {
+   "title": "Better Questions, with Claire Badger",
+   "url": "https://www.youtube.com/watch?v=XqTDcl6M_9U",
+   "by": "InnerDrive, with Claire Badger",
+   "meta": [
+    "About 43 minutes",
+    "2026",
+    "UK"
+   ],
+   "areas": [
+    4,
+    3
+   ],
+   "tags": [
+    "Free"
+   ],
+   "summary": "Claire Badger joins InnerDrive's Science of Learning podcast to work through research on asking better questions, covering how to write a good multiple-choice question, why specific retrieval questions keep students focused on what matters, and whether to start a quiz with easier questions. This is the video of the episode.",
+   "length": "30 to 60 minutes",
+   "audience": "Teachers",
+   "region": "UK",
+   "kind": "interview"
   }
  ]
 }

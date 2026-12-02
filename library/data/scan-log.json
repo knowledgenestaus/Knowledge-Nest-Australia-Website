@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-01",
+ "last_scan": "2026-12-03",
  "note": "Kept by the regular library scan. feeds lists where each source was checked, passed_over lists links looked at and not proposed. Dedupe by title as well as link: the library lists Think Forward Educators webinars under their own site address, not YouTube. held_over lists items worth proposing that could not be fully checked; look at them again on the next run and then remove them.",
  "feeds": {
   "3-Star Learning Experiences": "https://3starlearningexperiences.wordpress.com/feed/",
@@ -79,19 +79,22 @@
   "Mr Barton Maths Podcast": "https://www.mrbartonmaths.com/blog/feed/",
   "Emina McLean blog": "https://www.eminamclean.com/blog-feed.xml",
   "Structured Literacy Podcast episode pages": "https://www.buzzsprout.com/1987785/episodes/<id>-<slug> (the feed gives no link; take the enclosure address without .mp3; the page has a transcript)",
-  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog/rss.xml (did not parse on 1 December 2026)"
+  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog/rss.xml (did not parse on 1 December 2026)",
+  "Reach All Readers": "https://www.themeasuredmom.com/feed/ (episode pages are on reachallreaders.com and link a full transcript)",
+  "Reading Universe video pages": "https://readinguniverse.org/sitemap.xml lists every video page under /resources/video/; each page gives the running time and a transcript, so use it instead of YouTube",
+  "Think Forward Educators past webinars": "https://www.thinkforwardeducators.org/past-webinars-1?format=rss"
  },
  "could_not_check": {
   "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026)",
   "Evidence for Learning": "no feed found, YouTube channel quiet",
-  "researchED": "no new uploads on the channel found",
+  "researchED": "site refused the request on 3 December 2026; channel feed quiet",
   "Five from Five blog": "page loads but shows no dates",
   "Reach All Readers": "feed did not parse",
-  "Shanahan on Literacy": "feed did not parse",
+  "Shanahan on Literacy": "feed did not parse again on 3 December 2026",
   "Jamie Clark newsletter": "no feed found",
   "Peps Mccrea snacks": "feed did not parse",
-  "YouTube video pages": "blocked on 21, 24, 26 and 28 November and 1 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript",
-  "Five from Five site": "site returned an error on 19 November 2026",
+  "YouTube video pages": "blocked on 21, 24, 26 and 28 November 1 December and 3 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript",
+  "Five from Five site": "site returned an error on 19 November and 3 December 2026",
   "Lifelong Literacy (Lyn Stone)": "feed read on 26 November 2026, nothing new since April",
   "Teach Like a Champion blog": "feed read on 1 December 2026, nothing new since 1 November",
   "Progressively Incorrect site": "episode page answered 429 (rate limit) on 1 December 2026 after the feed was read; the feed itself gives the show notes, transcript and audio"
@@ -548,23 +551,94 @@
   {
    "url": "https://theeconomyofmeaning.com/2026/11/28/why-are-more-young-people-struggling-with-their-mental-health-the-many-pieces-of-a-complex-puzzle/",
    "why": "outside the library's scope"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ODAT3eJwWNU",
+   "why": "proposed under its readinguniverse.org address"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ZxZK4K7tojs",
+   "why": "proposed under its readinguniverse.org address"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=IT0UluCI2HE",
+   "why": "proposed under its readinguniverse.org address"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=5POxxmwKquA",
+   "why": "proposed under its readinguniverse.org address"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=O-tRWBmRfq0",
+   "why": "Reading Universe Five Finger Retell, under 90 seconds and slight; left out to keep the source mix"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/the-science-of-learning/episodes/S2-E7-Better-Questions-with-Dr-Claire-Badger-e3tbkmp",
+   "why": "audio copy of the InnerDrive episode, proposed under its YouTube address"
+  },
+  {
+   "url": "https://www.spelfabet.com.au/2026/12/free-online-early-literacy-screening-activities/",
+   "why": "informal screeners made to refer children to Spelfabet's paid January therapy groups"
+  },
+  {
+   "url": "https://www.teachermagazine.com/au_en/articles/pisa-2025-teachers-drive-student-success-but-behaviour-remains-a-barrier-to-learning",
+   "why": "news report on PISA 2025"
+  },
+  {
+   "url": "https://soundcloud.com/teacher-acer/teacher-staffroom-episode-82",
+   "why": "monthly round-up"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/02/which-future-should-we-prepare-education-for-and-no-this-isnt-about-ai/",
+   "why": "general commentary"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/01/what-have-happiness-researchers-themselves-learned-about-living-a-happy-life/",
+   "why": "outside the library's scope"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/understanding-capacity-to-explain",
+   "why": "second BlogAdvent reshare on the same day; kept to one Sherrington post per run"
+  },
+  {
+   "url": "https://harriettjanetos.substack.com/p/wet-behind-the-ears-dont-scrap-the",
+   "why": "long commentary replying to Sold a Story season 2 and other writers"
+  },
+  {
+   "url": "https://markrshinnphd.substack.com/p/we-can-and-should-display-di-or-other",
+   "why": "54-word note"
+  },
+  {
+   "url": "https://mutallyassuredinstruction.substack.com/p/echoes-in-the-halls",
+   "why": "personal reflection"
+  },
+  {
+   "url": "https://fillingthepail.substack.com/p/we-are-witnessing-the-wanton-destruction",
+   "why": "political commentary on England's curriculum"
+  },
+  {
+   "url": "https://hailihughes.substack.com/p/the-exhaustion-of-the-fight",
+   "why": "personal reflection"
+  },
+  {
+   "url": "https://tipsforteachers.substack.com/p/whats-new-on-mr-barton-maths-2",
+   "why": "website update"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=zJhcA0_4fOA",
+   "why": "Teachers Talk Radio panel chat on learning walks, opinion"
   }
  ],
  "held_over": [
   {
    "url": "https://www.youtube.com/watch?v=uSsexJc0nfo",
    "title": "The Reading League: Language Science and Syntax, with Julie Van Dyke (19 November 2026)",
-   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December"
+   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December"
   },
   {
-   "url": "https://www.youtube.com/watch?v=5POxxmwKquA",
-   "title": "Reading Universe: Building a Simple Sentence (24 November 2026)",
-   "why": "likely classroom footage for Watch, but the YouTube page was blocked on 26 November and no readinguniverse.org page was found yet. Still blocked on 28 November. Check next run. Still blocked on 1 December"
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=O-tRWBmRfq0",
-   "title": "Reading Universe: Quick Look: Five Finger Retell (23 November 2026)",
-   "why": "likely classroom footage for Watch, but the YouTube page was blocked on 26 November and no readinguniverse.org page was found yet. Still blocked on 28 November. Check next run. Still blocked on 1 December"
+   "url": "https://reachallreaders.com/how-to-get-started-with-syntax-instruction/",
+   "title": "Reach All Readers #256: How to get started with syntax instruction, with Margie Gillis (23 November 2026)",
+   "why": "found on 3 December once the feed was located; looks a practical fit for Listen but the transcript and running time were not yet read. Check next run"
   }
  ]
 }
