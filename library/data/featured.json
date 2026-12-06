@@ -1,34 +1,53 @@
 {
- "week_of": "2026-11-30",
- "intro": "Four free pieces I think are worth your time this week, chosen from the Substacks I follow most closely. Each one opens on the writer's own Substack.",
+ "week_of": "2026-12-07",
+ "intro": "Three free pieces I think are worth your time this week, chosen from the Substacks I follow most closely. Each one opens on the writer's own Substack.",
  "items": [
+  {
+   "url": "https://christophersuch.substack.com/p/the-most-common-reason-why-children-203",
+   "title": "The Most Common Reason Why Children Don’t Become Fluent Readers… And What We Can Do About It",
+   "by": "Christopher Such",
+   "why": "Christopher Such argues that the most common reason children leave primary school as dysfluent readers is simply that they do very little reading in class, then sets out a 30-minute repeated oral reading lesson and shares free texts sized for each year level. A practical one to plan around for next year."
+  },
+  {
+   "url": "https://kyliehoey.substack.com/p/relationships-are-not-a-substitute",
+   "title": "Relationships Are Not a Substitute for Learning",
+   "by": "Kylie Hoey",
+   "why": "Australian teaching leader Kylie Hoey pushes back on 'connection before content', arguing that relationships with our most challenging students are built through clear expectations, consistent consequences and real academic success, not in place of them. A timely read as you think about how you will start with a new class in 2027.",
+   "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fca6d41f3-4fa3-497f-aef9-aac3afa84ca7_577x433.png"
+  },
+  {
+   "url": "https://dtwuva.substack.com/p/what-does-it-mean-for-a-phone-ban",
+   "title": "What Does it Mean for a Phone Ban to \"Work?\"",
+   "by": "Daniel Willingham",
+   "why": "With phone bans now standard in Australian schools, Daniel Willingham explains why the small effects on test scores found so far are hard to interpret, and argues that the burden of proof should sit with those who want phones in class rather than with the teachers who want them put away. Useful thinking for any leader reviewing a phone policy."
+  }
+ ],
+ "archive": [
   {
    "url": "https://vmnalex.substack.com/p/the-f2-mathematics-curriculum-update",
    "title": "The F–2 Mathematics Curriculum Update",
    "by": "Alex Blanksby (VIC Maths Notes)",
-   "why": "Alex Blanksby of VIC Maths Notes works through ACARA's revised F to 2 Mathematics curriculum strand by strand, noting what is clearer, what has moved and the errors that slipped through, including swapped definitions of the commutative and associative properties. Well worth a read before you start planning for next year."
+   "week_of": "2026-11-30"
   },
   {
    "url": "https://tipsforteachers.substack.com/p/research-bite-86-the-impact-of-teacher",
    "title": "Research Bite #86: Teacher humour, teaching quality and student learning",
    "by": "Craig Barton (Tips for Teachers)",
-   "why": "Craig Barton breaks down a German experiment in which the same geography lesson was filmed with different kinds of humour. Jokes tied to the content lifted students' motivation and their sense of the relationship, while jokes at students' expense did clear harm, and his tips on planning a minute of on-topic humour are easy to try."
+   "week_of": "2026-11-30"
   },
   {
    "url": "https://thenext30years.substack.com/p/skepticism-based-education",
    "title": "Skepticism-Based Education",
    "by": "Robert Pondiscio (The Next 30 Years)",
-   "why": "Robert Pondiscio picks up the closing question of Sold a Story's second season and turns it around, asking why we demand so much evidence for Direct Instruction yet so little for cherished ideas like minimally guided learning, constant differentiation and teaching transferable skills. A thoughtful prompt for any leadership team reflecting on what it believes about teaching."
+   "week_of": "2026-11-30"
   },
   {
    "url": "https://thenidhigritty.substack.com/p/did-your-child-win-the-teacher-lottery",
    "title": "Did Your Child Win the Teacher Lottery?",
    "by": "Nidhi Sachdeva (The Nidhi-Gritty)",
-   "why": "Canadian teacher educator Nidhi Sachdeva asks why the quality of a child's teaching so often comes down to which name is on the class list, and argues that systems, not individual teachers, should own the fix through evidence-informed preparation, coaching and ongoing professional learning. A timely read for leaders thinking about how they will induct and support staff next year.",
+   "week_of": "2026-11-30",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd09a0705-a116-49e9-8bb0-5c7e24faefcb_1672x941.png"
-  }
- ],
- "archive": [
+  },
   {
    "url": "https://nataliewexler.substack.com/p/my-visit-to-alpha-school-part-1",
    "title": "My Visit to Alpha School (a three-part series)",
