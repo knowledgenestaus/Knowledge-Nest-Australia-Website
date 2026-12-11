@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-05",
+ "last_scan": "2026-12-12",
  "note": "Kept by the regular library scan. feeds lists where each source was checked, passed_over lists links looked at and not proposed. Dedupe by title as well as link: the library lists Think Forward Educators webinars under their own site address, not YouTube. held_over lists items worth proposing that could not be fully checked; look at them again on the next run and then remove them.",
  "feeds": {
   "3-Star Learning Experiences": "https://3starlearningexperiences.wordpress.com/feed/",
@@ -79,7 +79,7 @@
   "Mr Barton Maths Podcast": "https://www.mrbartonmaths.com/blog/feed/",
   "Emina McLean blog": "https://www.eminamclean.com/blog-feed.xml",
   "Structured Literacy Podcast episode pages": "https://www.buzzsprout.com/1987785/episodes/<id>-<slug> (the feed gives no link; take the enclosure address without .mp3; the page has a transcript)",
-  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog/rss.xml (did not parse on 1 December 2026)",
+  "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog (the blog page itself lists posts newest first with dates; the rss address is not a feed)",
   "Reach All Readers": "https://www.themeasuredmom.com/feed/ (episode pages are on reachallreaders.com and link a full transcript)",
   "Reading Universe video pages": "https://readinguniverse.org/sitemap.xml lists every video page under /resources/video/; each page gives the running time and a transcript, so use it instead of YouTube",
   "Think Forward Educators past webinars": "https://www.thinkforwardeducators.org/past-webinars-1?format=rss",
@@ -87,20 +87,21 @@
   "Mr Barton Maths Podcast episode pages": "https://podcast.mrbartonmaths.com/<slug>/ (from the blog feed; the page gives the running time)"
  },
  "could_not_check": {
-  "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026)",
+  "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026); still a browser challenge on 12 December 2026",
   "Evidence for Learning": "no feed found, YouTube channel quiet",
-  "researchED": "site refused the request on 3 and 5 December 2026; channel feed quiet",
+  "researchED": "site refused the request from the shell on 3, 5 and 8 December 2026; a stored copy of the home page read on 8 December showed nothing new and no Australian events; channel feed quiet; refused again on 12 December 2026",
   "Five from Five blog": "page loads but shows no dates",
   "Reach All Readers": "feed did not parse",
-  "Shanahan on Literacy": "feed did not parse again on 5 December 2026",
+  "Shanahan on Literacy": "the rss address returns the blog page, not a feed; read https://www.shanahanonliteracy.com/blog directly (worked on 8 December 2026); on 10 December only a stored copy from 9 December could be read, nothing new since 5 December",
   "Jamie Clark newsletter": "no feed found",
   "Peps Mccrea snacks": "feed did not parse",
-  "YouTube video pages": "blocked on 21, 24, 26 and 28 November 1, 3 and 5 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript",
-  "Five from Five site": "site returned an error on 19 November and 3 December 2026",
+  "YouTube video pages": "blocked on 21, 24, 26 and 28 November 1, 3, 5, 8, 10 and 12 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript",
+  "Five from Five site": "site returned an error on 19 November, 3 and 8 December 2026",
   "Lifelong Literacy (Lyn Stone)": "feed read on 26 November 2026, nothing new since April",
-  "Teach Like a Champion blog": "feed timed out on 5 December 2026; nothing new since 1 November when last read",
+  "Teach Like a Champion blog": "feed timed out on 5 December 2026; nothing new since 1 November when last read; feed empty again on 10 December 2026; connection reset on 12 December 2026",
   "Progressively Incorrect site": "episode page answered 429 (rate limit) on 1 December 2026 after the feed was read; the feed itself gives the show notes, transcript and audio",
-  "Economy of Meaning": "feed answered 429 (rate limit) on 5 December 2026"
+  "Reading Universe sitemap": "answered 429 on 8 December 2026 after a first read that listed no video pages; channel feed quiet since 30 November",
+  "Think Forward Educators events": "events page could only be read as a stored copy from 8 November on 10 December 2026, so upcoming webinars could not be confirmed"
  },
  "passed_over": [
   {
@@ -698,18 +699,263 @@
   {
    "url": "https://www.youtube.com/watch?v=Zzi3brz2J5E",
    "why": "event highlights reel"
+  },
+  {
+   "url": "https://christophersuch.substack.com/p/the-most-common-reason-why-children-203",
+   "why": "strong piece on reading volume and fluency, but already put forward as a This week's reading pick (pull request 65), so not doubled up here"
+  },
+  {
+   "url": "https://markrshinnphd.substack.com/p/test-until-you-find-success",
+   "why": "history of survey level assessment that turns into a tour of the author's own tools"
+  },
+  {
+   "url": "https://vmnalex.substack.com/p/countering-the-udfs",
+   "why": "VCE exam calculator rules, administrative"
+  },
+  {
+   "url": "https://tipsforteachers.substack.com/p/research-bite-88-bridging-gaps-in",
+   "why": "summary of a small correlational study on number sense; no clear change to practice"
+  },
+  {
+   "url": "https://marymyatt.substack.com/p/access-shouldnt-have-to-wait",
+   "why": "short newsletter update"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/every-child-should-grow-a-bean-and",
+   "why": "BlogAdvent reshare, opinion on wider school experiences; kept to one Sherrington post per run"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/adam3564/episodes/Doug-Lemov-in-the-house-e3th23m",
+   "why": "They Behave For Me chat with Doug Lemov; wide-ranging conversation with thin show notes"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/kieran-mackle/episodes/What-Does-Progress-Actually-Look-Like-e3thruv",
+   "why": "general discussion of what progress means, opinion"
+  },
+  {
+   "url": "https://www.teachermagazine.com/au_en/articles/what-happened-to-finnish-education",
+   "why": "system-level commentary on Finland's PISA decline"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/07/do-students-in-steiner-waldorf-education-perform-better-a-first-meta-analysis/",
+   "why": "commentary on a meta-analysis, outside the library's scope"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/07/when-a-scientific-concept-has-to-explain-too-much-new-article-in-berj/",
+   "why": "general commentary about research"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/06/one-of-the-biggest-challenges-for-evidence-informed-education-where-do-you-set-the-bar/",
+   "why": "general commentary about using research"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/06/funny-on-sunday-it-dont-mean-a-thing/",
+   "why": "not a resource"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/05/alpha-school-learning-twice-as-fast-but-what-exactly-are-students-learning-no-not-a-rant/",
+   "why": "commentary on a US school model"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/05/how-has-educational-research-changed-over-the-past-few-decades/",
+   "why": "general commentary about research"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/04/about-tutoring-evidence-informed-on-paper-does-not-mean-evidence-informed-in-practice/",
+   "why": "general commentary about research use"
+  },
+  {
+   "url": "https://grattan.edu.au/shake-up-the-ndis-to-better-support-disabled-australians-2/",
+   "why": "NDIS policy, outside the library's scope"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=PoU9wGluBxM",
+   "why": "NDIS policy, outside the library's scope"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AEqpyYD_6oI",
+   "why": "Teachers Talk Radio opinion or reaction show"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Ri5s7As4SBw",
+   "why": "Teachers Talk Radio opinion or reaction show"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Oy2zIoz4jJk",
+   "why": "Teachers Talk Radio on AI in higher education, outside the library's scope"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YAF6ZlWunNw",
+   "why": "Understood video on ADHD and time for adults, not aimed at teachers"
+  },
+  {
+   "url": "https://nataliewexler.substack.com/p/if-students-cant-answer-a-question",
+   "why": "useful ideas on wait time and writing before discussion, but framed as an argument about the limits of direct instruction; left out on the tight alignment line"
+  },
+  {
+   "url": "https://scienceofreadingclassroom.substack.com/p/moving-beyond-kwl-charts-using-ran",
+   "why": "one teacher's account of trying a chart strategy in her own intervention group"
+  },
+  {
+   "url": "https://readwritejen.substack.com/p/reading-for-pleasure-can-you-timetable",
+   "why": "opinion on England's reading for pleasure policy"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/reviewing-lessons-from-the-perspective",
+   "why": "BlogAdvent reshare; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/class-discussion-forensics-generating",
+   "why": "BlogAdvent reshare; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/systematic-inclusion-is-literally",
+   "why": "BlogAdvent reshare; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://carlhendrick.substack.com/p/the-dispatch-new-research-in-learning",
+   "why": "research round-up"
+  },
+  {
+   "url": "https://harriettjanetos.substack.com/p/a-humbling-encounter-with-the-hierarchy",
+   "why": "reply in a debate about evidence, general commentary"
+  },
+  {
+   "url": "https://mutallyassuredinstruction.substack.com/p/my-favourite-ed-books-of-2026",
+   "why": "book list"
+  },
+  {
+   "url": "https://fillingthepail.substack.com/p/the-last-thing-future-engineers-need",
+   "why": "opinion on England's vocational GCSE policy"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/08/maths-or-language-for-a-better-future-probably-both/",
+   "why": "commentary on an economics study, no change to practice"
+  },
+  {
+   "url": "https://reachallreaders.com/why-are-there-so-many-models-of-reading-and-writing-part-1/",
+   "why": "Reach All Readers 257 with Young-Suk Grace Kim, part 1: a short introduction built around her new book; the later parts on the models themselves may be stronger, so look at those when they appear"
+  },
+  {
+   "url": "https://soundcloud.com/teacher-acer/helping-students-question-ai",
+   "why": "Teacher Magazine podcast on AI chatbots, technology topic outside the library's scope"
+  },
+  {
+   "url": "https://soundcloud.com/teacher-acer/sneak-peek-helping-students",
+   "why": "teaser"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XIkzs3nHyzw",
+   "why": "Steplab conversation centred on Harry Fletcher-Wood's new book; book promotion"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=FYh2ceb7zuM",
+   "why": "Teachers Talk Radio opinion show on exclusions"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dHMTe687MSM",
+   "why": "Understood ADHD Aha interview, not aimed at teachers"
+  },
+  {
+   "url": "https://mutallyassuredinstruction.substack.com/p/but-who-steers-the-ship",
+   "why": "opinion piece on how leadership portfolios compete, including behaviour and wellbeing; left out on the tight alignment line"
+  },
+  {
+   "url": "https://dtwuva.substack.com/p/the-trap-of-what-works",
+   "why": "general commentary about how people reason about policies and evidence"
+  },
+  {
+   "url": "https://markrshinnphd.substack.com/p/if-you-need-stitches-you-get-stitches",
+   "why": "short reply to another writer"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/artful-teaching-is-built-on-sound",
+   "why": "short BlogAdvent reflection; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/teacher-development-in-lawra-nw-ghana",
+   "why": "account of a development project in Ghana, not a practice piece"
+  },
+  {
+   "url": "https://teacherhead.com/2026/12/11/teacher-development-in-lawra-nw-ghana-professionalism-in-the-face-of-the-most-extreme-challenges/",
+   "why": "same piece as the Substack post on Ghana"
+  },
+  {
+   "url": "https://tipsforteachers.substack.com/p/whats-new-on-mr-barton-maths-3",
+   "why": "update on his own website tools"
+  },
+  {
+   "url": "https://scienceofreadingclassroom.substack.com/p/sound-off-how-have-we-changed-your",
+   "why": "reader call-out, not an article"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/10/learning-how-to-learn-are-we-forgetting-something-in-teacher-education/",
+   "why": "commentary on a study of teacher education reading lists, no change to practice"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/11/why-should-i-still-learn-if-ai-can-do-it-all-anyway/",
+   "why": "AI commentary, outside the library's scope"
+  },
+  {
+   "url": "https://www.voyagersopris.com/podcasts/2026/integrating-academics-and-behavior-matters",
+   "why": "EDVIEW360 on joining academic and behaviour MTSS; a general, experience-based conversation set in US districts with little a teacher or leader could apply directly"
+  },
+  {
+   "url": "https://jonesandmclean.podbean.com/e/8-on-2026/",
+   "why": "end of year countdown of favourite things, not a practice episode"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/mindthegap-edu/episodes/How-to-Start-a-Revolution----in-Professional-Learning--with-Rob-Coe-and-Stuart-Kime--Mind-the-Gap--Ep-134-S7-E8-e3to1ht",
+   "why": "Mind the Gap 134 with Rob Coe and Stuart Kime on their paper calling for a rethink of professional learning; a general argument about professional development more than a practice to apply, left out on the tight alignment line"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/adam3564/episodes/Are-the-curriculum-reforms-mad--bad--evil-or----ok--With-Sir-Jon-Coles-e3tvpio",
+   "why": "opinion on England's curriculum reforms"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=ua_iXUg1wZw",
+   "why": "Reading Universe interactive guide to pronouncing phonemes in American English; vowel sounds differ from Australian speech"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=atzSySrJGqg",
+   "why": "Reading Universe phoneme pronunciation video in American English"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yys36UD9AwE",
+   "why": "Education Scotland critical literacy series, not aligned"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=kdndU78BKjo",
+   "why": "Education Scotland critical literacy series, not aligned"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hF66gTX_9TA",
+   "why": "Education Scotland critical literacy series, not aligned"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=_VLJCVPabXE",
+   "why": "Teachers Talk Radio opinion show"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DYuQxXpnxts",
+   "why": "Teachers Talk Radio on England's exam policy"
   }
  ],
  "held_over": [
   {
    "url": "https://www.youtube.com/watch?v=uSsexJc0nfo",
    "title": "The Reading League: Language Science and Syntax, with Julie Van Dyke (19 November 2026)",
-   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December. On 5 December the page opened and gave its description (Julie Van Dyke with Jessica Toste on her Reading League Journal article) but no running time or transcript"
+   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December. On 5 December the page opened and gave its description (Julie Van Dyke with Jessica Toste on her Reading League Journal article) but no running time or transcript. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December"
   },
   {
    "url": "https://www.youtube.com/watch?v=uG3Ssg-3AsU",
    "title": "Steplab: The Power of Group Rehearsal, Astrea Academy Trust (3 December 2026)",
-   "why": "may suit Learn as a school story, but the YouTube page answered 429 on 5 December so it could not be watched or timed. Check next run"
+   "why": "may suit Learn as a school story, but the YouTube page answered 429 on 5 December so it could not be watched or timed. Check next run. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=0E8WQayJexU",
+   "title": "Reading Universe: Writing a Gist Statement (8 December 2026)",
+   "why": "classroom footage from the Windward School that may suit Watch, but YouTube was blocked on 10 December and the video's own page on readinguniverse.org could not be found yet. Check next run. Still blocked on 12 December"
   }
  ]
 }
