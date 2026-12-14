@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-12",
+ "last_scan": "2026-12-15",
  "note": "Kept by the regular library scan. feeds lists where each source was checked, passed_over lists links looked at and not proposed. Dedupe by title as well as link: the library lists Think Forward Educators webinars under their own site address, not YouTube. held_over lists items worth proposing that could not be fully checked; look at them again on the next run and then remove them.",
  "feeds": {
   "3-Star Learning Experiences": "https://3starlearningexperiences.wordpress.com/feed/",
@@ -939,23 +939,93 @@
   {
    "url": "https://www.youtube.com/watch?v=DYuQxXpnxts",
    "why": "Teachers Talk Radio on England's exam policy"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/concrete-not-sand-build-on-what-they",
+   "why": "BlogAdvent reshare; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/behaviour-management-a-bill-rogers",
+   "why": "BlogAdvent reshare; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/responsive-teaching-in-action-an",
+   "why": "BlogAdvent reshare; one Sherrington post is already on the pending list"
+  },
+  {
+   "url": "https://tipsforteachers.substack.com/p/research-bite-89-the-conceptual-and",
+   "why": "about research methods on screen time, general commentary about research"
+  },
+  {
+   "url": "https://carouselteachlearnlead.substack.com/p/carousel-teaching-now-does-primary",
+   "why": "promotion"
+  },
+  {
+   "url": "https://www.wagollteaching.com/p/bringing-routines-to-life-meet-kingsley",
+   "why": "one school's mascot for routines, not clearly aligned"
+  },
+  {
+   "url": "https://scienceoflearning.substack.com/p/what-role-does-reflection-play-in",
+   "why": "about initial teacher education, outside the library's scope"
+  },
+  {
+   "url": "https://marymyatt.substack.com/p/what-could-the-new-national-curriculum",
+   "why": "about England's curriculum review"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/14/the-power-of-the-tomato-working-less-and-getting-more-done/",
+   "why": "commentary on a study of timed breaks with university students, no change to practice"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/13/funny-on-sunday-from-inside-the-ivory-tower/",
+   "why": "not a resource"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2026/12/12/home-language-and-academic-achievement-where-you-live-also-matters/",
+   "why": "commentary on a study, outside the library's scope"
+  },
+  {
+   "url": "https://educationrickshaw.com/s6e6-kurt-engelmann-and-alisa-kerr-on-sold-a-story-season-2-part-2/",
+   "why": "commentary on Sold a Story, as with part 1"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/kieran-mackle/episodes/Beyond-the-Hype-What-AI-Literacy-Actually-Looks-Like-in-the-Classroom-e3u1ah0",
+   "why": "AI literacy, outside the library's scope"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=bdBV_3xZZmQ",
+   "why": "Understood video for adults with ADHD, not for teachers"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=vcnPMOYL3ro",
+   "why": "Uncommon Schools promotional video in Spanish"
   }
  ],
  "held_over": [
   {
    "url": "https://www.youtube.com/watch?v=uSsexJc0nfo",
    "title": "The Reading League: Language Science and Syntax, with Julie Van Dyke (19 November 2026)",
-   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December. On 5 December the page opened and gave its description (Julie Van Dyke with Jessica Toste on her Reading League Journal article) but no running time or transcript. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December"
+   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December. On 5 December the page opened and gave its description (Julie Van Dyke with Jessica Toste on her Reading League Journal article) but no running time or transcript. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December. Still blocked on 15 December"
   },
   {
    "url": "https://www.youtube.com/watch?v=uG3Ssg-3AsU",
    "title": "Steplab: The Power of Group Rehearsal, Astrea Academy Trust (3 December 2026)",
-   "why": "may suit Learn as a school story, but the YouTube page answered 429 on 5 December so it could not be watched or timed. Check next run. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December"
+   "why": "may suit Learn as a school story, but the YouTube page answered 429 on 5 December so it could not be watched or timed. Check next run. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December. Still blocked on 15 December"
   },
   {
    "url": "https://www.youtube.com/watch?v=0E8WQayJexU",
    "title": "Reading Universe: Writing a Gist Statement (8 December 2026)",
-   "why": "classroom footage from the Windward School that may suit Watch, but YouTube was blocked on 10 December and the video's own page on readinguniverse.org could not be found yet. Check next run. Still blocked on 12 December"
+   "why": "classroom footage from the Windward School that may suit Watch, but YouTube was blocked on 10 December and the video's own page on readinguniverse.org could not be found yet. Check next run. Still blocked on 12 December. Still blocked on 15 December"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=JT3EEYObeNc",
+   "title": "Simon Breakspear: Russell Lea Public School Case Study (14 December 2026)",
+   "why": "Australian school story on Teaching Sprints that may suit Learn if it is more than a promotion, but YouTube was blocked on 15 December so it could not be watched or timed. Check next run"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XeWPCyFJXjc",
+   "title": "Simon Breakspear: Hellyer College, Teaching Sprints Case Study (14 December 2026)",
+   "why": "as for the Russell Lea case study; YouTube was blocked on 15 December. Check next run"
   }
  ]
 }
