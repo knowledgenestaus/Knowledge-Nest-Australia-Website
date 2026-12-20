@@ -1,29 +1,48 @@
 {
- "week_of": "2026-12-14",
+ "week_of": "2026-12-21",
  "intro": "Three free pieces I think are worth your time this week, chosen from the Substacks I follow most closely. Each one opens on the writer's own Substack.",
  "items": [
+  {
+   "url": "https://readwritejen.substack.com/p/out-with-the-old-and-thinking-about",
+   "title": "Out with the Old and Thinking about Literacy Instruction in 2027",
+   "by": "Jen O’Sullivan (Jen's Substack)",
+   "why": "Irish literacy lecturer Jen O'Sullivan names seven practices she would happily leave behind in 2026, from literacy stations to the Friday spelling test, then poses six questions for the year ahead. I like that she asks what we could stop doing before we add anything new, which makes it a handy read while you plan for 2027."
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/reviewing-lessons-from-the-perspective",
+   "title": "Reviewing lessons from the perspective of the least confident. Are you reaching them?",
+   "by": "Tom Sherrington",
+   "why": "Tom Sherrington asks us to look at our lessons through the eyes of the least confident students, who can be present but drifting further behind. His practical advice on participation, checking for understanding, scaffolding and time for consolidation is well worth keeping beside you as you plan for a new class.",
+   "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53f76e6d-c2be-4829-b284-9a0bc5760a95_1860x900.webp"
+  },
+  {
+   "url": "https://dtwuva.substack.com/p/the-trap-of-what-works",
+   "title": "The Trap of \"What Works\"",
+   "by": "Daniel Willingham",
+   "why": "Daniel Willingham explains why a policy like nightly homework is clear enough for a leader to act on but too vague to tell us what students will learn. If your team is weighing up new initiatives for 2027, his advice to spell out exactly how you expect a change to work is a great place to start."
+  }
+ ],
+ "archive": [
   {
    "url": "https://christophersuch.substack.com/p/the-most-common-reason-why-children-203",
    "title": "The Most Common Reason Why Children Don’t Become Fluent Readers… And What We Can Do About It",
    "by": "Christopher Such",
-   "why": "Christopher Such argues that the most common reason children leave primary school as dysfluent readers is simply that they do too little reading in class once phonics is in place. He sets out a practical repeated oral reading lesson of about 30 minutes, with echo reading and paired practice, and shares a free folder of texts to get you started."
+   "week_of": "2026-12-14"
   },
   {
    "url": "https://paulkirschner173727.substack.com/p/expert-teachers-dont-just-use-strategies",
    "title": "Expert Teachers Don’t Just Use Strategies — They Design for Memory",
    "by": "Paul Kirschner and Nidhi Sachdeva",
-   "why": "Paul Kirschner and Nidhi Sachdeva argue that what sets expert teachers apart is not a longer list of strategies but knowing why and when each move matters, from managing attention and working memory to calibrating desirable difficulties. A great reminder to judge lessons by what students remember later, not by how smooth they looked on the day.",
+   "week_of": "2026-12-14",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b755d11-5125-4a81-a118-f91597ef46b6_1204x470.jpeg"
   },
   {
    "url": "https://mutallyassuredinstruction.substack.com/p/but-who-steers-the-ship",
    "title": "But who steers the ship?",
    "by": "Shaun Brien",
-   "why": "Victorian teacher and leader Shaun Brien asks who makes sure behaviour, curriculum, instruction and assessment work together rather than pulling against each other, and argues they need to be tackled in that order. A useful read for leadership teams setting their priorities for 2027.",
+   "week_of": "2026-12-14",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10b86e03-58a6-41fa-99e2-e241a195c2e7_1670x942.png"
-  }
- ],
- "archive": [
+  },
   {
    "url": "https://vmnalex.substack.com/p/the-f2-mathematics-curriculum-update",
    "title": "The F–2 Mathematics Curriculum Update",
