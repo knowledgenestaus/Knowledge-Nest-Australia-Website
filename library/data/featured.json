@@ -1,29 +1,50 @@
 {
- "week_of": "2026-12-14",
+ "week_of": "2026-12-28",
  "intro": "Three free pieces I think are worth your time this week, chosen from the Substacks I follow most closely. Each one opens on the writer's own Substack.",
  "items": [
+  {
+   "url": "https://scienceofreadingclassroom.substack.com/p/moving-from-understanding-text-to",
+   "title": "Moving from Understanding Text to Creating Text",
+   "by": "Jennifer (Science of Reading Classroom)",
+   "why": "An American intervention teacher shows how she takes students from reading a complex nonfiction text to writing their own feature articles, using the Teaching and Learning Cycle that began with the Sydney School genre theorists. I love her worked example of sentence unpacking and collaborative text reconstruction, two routines you could try in your own classroom next term.",
+   "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fae5e38a9-fa50-459f-88b5-11e1e2805287_1536x1604.jpeg"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/exploring-confusion-around-modelling",
+   "title": "Exploring confusion around modelling: \"I do, we do, you do\" vs guided and independent practice",
+   "by": "Tom Sherrington",
+   "why": "Tom Sherrington untangles how 'I do, we do, you do' fits with guided and independent practice, and argues that the 'you do' phase still needs plenty of guidance until students are succeeding at a high rate. A timely read as you plan your first units for 2027, especially if your school uses a whole school lesson model, which he says each subject team needs to shape for itself.",
+   "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F78bdd744-d82a-4789-88c6-c97222c7ff24_2292x1004.png"
+  },
+  {
+   "url": "https://mutallyassuredinstruction.substack.com/p/theyre-only-chasing-safety",
+   "title": "They’re only chasing safety",
+   "by": "Shaun Brien",
+   "why": "Victorian teacher and leader Shaun Brien names four things that build psychological safety for staff (leaders who keep their promises, agendas sent out early, open information sharing and fair treatment), then shows how the same idea applies to students through cold calling and a culture of error. Well worth sharing with your leadership team before the new school year begins.",
+   "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a903513-7b01-49c9-b8ce-8429bab8e717_1670x942.png"
+  }
+ ],
+ "archive": [
   {
    "url": "https://christophersuch.substack.com/p/the-most-common-reason-why-children-203",
    "title": "The Most Common Reason Why Children Don’t Become Fluent Readers… And What We Can Do About It",
    "by": "Christopher Such",
-   "why": "Christopher Such argues that the most common reason children leave primary school as dysfluent readers is simply that they do too little reading in class once phonics is in place. He sets out a practical repeated oral reading lesson of about 30 minutes, with echo reading and paired practice, and shares a free folder of texts to get you started."
+   "week_of": "2026-12-14"
   },
   {
    "url": "https://paulkirschner173727.substack.com/p/expert-teachers-dont-just-use-strategies",
    "title": "Expert Teachers Don’t Just Use Strategies — They Design for Memory",
    "by": "Paul Kirschner and Nidhi Sachdeva",
-   "why": "Paul Kirschner and Nidhi Sachdeva argue that what sets expert teachers apart is not a longer list of strategies but knowing why and when each move matters, from managing attention and working memory to calibrating desirable difficulties. A great reminder to judge lessons by what students remember later, not by how smooth they looked on the day.",
+   "week_of": "2026-12-14",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1b755d11-5125-4a81-a118-f91597ef46b6_1204x470.jpeg"
   },
   {
    "url": "https://mutallyassuredinstruction.substack.com/p/but-who-steers-the-ship",
    "title": "But who steers the ship?",
    "by": "Shaun Brien",
-   "why": "Victorian teacher and leader Shaun Brien asks who makes sure behaviour, curriculum, instruction and assessment work together rather than pulling against each other, and argues they need to be tackled in that order. A useful read for leadership teams setting their priorities for 2027.",
+   "week_of": "2026-12-14",
    "image": "https://substackcdn.com/image/fetch/w_600,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F10b86e03-58a6-41fa-99e2-e241a195c2e7_1670x942.png"
-  }
- ],
- "archive": [
+  },
   {
    "url": "https://vmnalex.substack.com/p/the-f2-mathematics-curriculum-update",
    "title": "The F–2 Mathematics Curriculum Update",
