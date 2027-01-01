@@ -1,5 +1,5 @@
 {
- "last_scan": "2026-12-22",
+ "last_scan": "2027-01-02",
  "note": "Kept by the regular library scan. feeds lists where each source was checked, passed_over lists links looked at and not proposed. Dedupe by title as well as link: the library lists Think Forward Educators webinars under their own site address, not YouTube. held_over lists items worth proposing that could not be fully checked; look at them again on the next run and then remove them.",
  "feeds": {
   "3-Star Learning Experiences": "https://3starlearningexperiences.wordpress.com/feed/",
@@ -40,7 +40,7 @@
   "Pedagogy to Practice": "https://feeds.acast.com/public/shows/pedagogy-to-practice",
   "Progressively Incorrect": "https://educationrickshaw.com/feed/",
   "RADLD": "https://www.youtube.com/feeds/videos.xml?channel_id=UC5J2oZIiKfB4VG0Zq_xabUA",
-  "Reading Road Trip": "https://reading-roadtrip.castos.com/feed",
+  "Reading Road Trip": "https://feeds.castos.com/omrn5 (reading-roadtrip.castos.com/feed redirects here)",
   "Reading Universe": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6ixEBT1m3bm_FaJ8DyeD8A",
   "SPELD NSW site": "https://www.speldnsw.org.au/feed/",
   "Science of Reading Podcast": "https://feeds.buzzsprout.com/612361.rss",
@@ -81,30 +81,34 @@
   "Structured Literacy Podcast episode pages": "https://www.buzzsprout.com/1987785/episodes/<id>-<slug> (the feed gives no link; take the enclosure address without .mp3; the page has a transcript)",
   "Shanahan on Literacy": "https://www.shanahanonliteracy.com/blog (the blog page itself lists posts newest first with dates; the rss address is not a feed)",
   "Reach All Readers": "https://www.themeasuredmom.com/feed/ (episode pages are on reachallreaders.com and link a full transcript)",
-  "Reading Universe video pages": "https://readinguniverse.org/sitemap.xml lists every video page under /resources/video/; each page gives the running time and a transcript, so use it instead of YouTube. On 17 December the sitemap index listed no video pages; the YouTube feed description gives the readinguniverse.org address for newer videos, and older ones sit at the same path with the title as the last part",
+  "Reading Universe video pages": "https://readinguniverse.org/sitemap.xml lists every video page under /resources/video/; each page gives the running time and a transcript, so use it instead of YouTube. On 17 December the sitemap index listed no video pages; the YouTube feed description gives the readinguniverse.org address for newer videos, and older ones sit at the same path with the title as the last part. On 29 December the page for a new video was found from the link in the Quick Look description on YouTube (same folder, title as the last part) and gave the running time (duration in the page data) and a transcript",
   "Think Forward Educators past webinars": "https://www.thinkforwardeducators.org/past-webinars-1?format=rss",
   "Reach All Readers (audio)": "https://feeds.buzzsprout.com/861292.rss (gives running times; episode pages on reachallreaders.com link a transcript PDF)",
   "Mr Barton Maths Podcast episode pages": "https://podcast.mrbartonmaths.com/<slug>/ (from the blog feed; the page gives the running time)",
-  "Melissa and Lori Love Literacy episode pages": "https://www.buzzsprout.com/287733/episodes/<id>-<slug> (the audio feed's enclosure address without .mp3; the page gives the running time, chapters and a transcript, so use it when YouTube is blocked)"
+  "Melissa and Lori Love Literacy episode pages": "https://www.buzzsprout.com/287733/episodes/<id>-<slug> (the audio feed's enclosure address without .mp3; the page gives the running time, chapters and a transcript, so use it when YouTube is blocked)",
+  "The Leading Learning Podcast": "https://feeds.buzzsprout.com/2606776.rss"
  },
  "could_not_check": {
-  "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026); still a browser challenge on 12 December 2026; still a browser challenge on 22 December 2026",
-  "Evidence for Learning": "no feed found, YouTube channel quiet",
-  "researchED": "site refused the request from the shell on 3, 5 and 8 December 2026; a stored copy of the home page read on 8 December showed nothing new and no Australian events; channel feed quiet; refused again on 12 December 2026; refused again (403) on 22 December 2026",
+  "AERO": "edresearch.edu.au shows a browser challenge, even in the built-in browser (24 November 2026); still a browser challenge on 12 December 2026; still a browser challenge on 22 December 2026; the resources page came back empty to the shell on 24 December 2026; browser challenge again on 26 December 2026; browser challenge again on 29 December 2026; browser challenge again on 31 December 2026; browser challenge again on 2 January 2027",
+  "Evidence for Learning": "no feed found, YouTube channel quiet; news page listed no items on 24 December 2026; news page listed no items on 26 December 2026; news page listed no items on 29 December 2026; news page listed no items on 31 December 2026",
+  "researchED": "site refused the request from the shell on 3, 5 and 8 December 2026; a stored copy of the home page read on 8 December showed nothing new and no Australian events; channel feed quiet; refused again on 12 December 2026; refused again (403) on 22 December 2026; refused again (403) on 24 December 2026; home page loaded in the shell on 26 December 2026, no Australian events and nothing new; 403 on 29 December 2026, channel feed quiet; 403 on 31 December 2026, channel feed quiet; 403 on 2 January 2027, channel feed quiet",
   "Five from Five blog": "page loads but shows no dates",
-  "Reach All Readers": "feed did not parse; reachallreaders.com answered 403 on 22 December 2026 (the Buzzsprout audio feed still works)",
-  "Shanahan on Literacy": "the rss address returns the blog page, not a feed; read https://www.shanahanonliteracy.com/blog directly (worked on 8 December 2026); on 10 December only a stored copy from 9 December could be read, nothing new since 5 December",
+  "Reach All Readers": "feed did not parse; reachallreaders.com answered 403 on 22 December 2026 (the Buzzsprout audio feed still works); 403 again on 24 December 2026; 403 again on 26 December 2026; 403 again on 29 December 2026; 403 again on 31 December 2026; 403 again on 2 January 2027",
+  "Shanahan on Literacy": "the rss address returns the blog page, not a feed; read https://www.shanahanonliteracy.com/blog directly (worked on 8 December 2026); on 10 December only a stored copy from 9 December could be read, nothing new since 5 December; on 24 December 2026 the blog page loaded in the shell but post dates and links could not be picked out, nothing new seen; on 26 December 2026 post links could be picked out of the blog page (href values containing /blog/), newest still the charities post; newest still the charities post on 31 December 2026; newest still the charities post on 2 January 2027",
   "Jamie Clark newsletter": "no feed found",
   "Peps Mccrea snacks": "feed did not parse",
-  "YouTube video pages": "blocked on 21, 24, 26 and 28 November 1, 3, 5, 8, 10, 12, 15, 17 and 19 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript; on 22 December the pages loaded but asked for a sign-in, so still no running times",
+  "YouTube video pages": "blocked on 21, 24, 26 and 28 November 1, 3, 5, 8, 10, 12, 15, 17 and 19 December 2026 (429 or an empty page), so videos could not be watched or timed; channel feeds still work. Reading Universe videos can be checked on readinguniverse.org instead, which gives the running time and a transcript; on 22 December the pages loaded but asked for a sign-in, so still no running times; on 24 December one video page loaded without a title or running time and another answered 429; 429 again on 26 December 2026; on 29 December 2026 two pages answered 429 and one asked for a sign-in; 429 on 31 December 2026; sign-in request and 429 on 2 January 2027",
   "Five from Five site": "site returned an error on 19 November, 3 and 8 December 2026",
   "Lifelong Literacy (Lyn Stone)": "feed read on 26 November 2026, nothing new since April",
   "Teach Like a Champion blog": "feed timed out on 5 December 2026; nothing new since 1 November when last read; feed empty again on 10 December 2026; connection reset on 12 December 2026; connection reset on 17 December 2026; feed did not load on 19 December 2026",
   "Progressively Incorrect site": "episode page answered 429 (rate limit) on 1 December 2026 after the feed was read; the feed itself gives the show notes, transcript and audio",
   "Reading Universe sitemap": "answered 429 on 8 December 2026 after a first read that listed no video pages; channel feed quiet since 30 November",
-  "Think Forward Educators events": "events page could only be read as a stored copy from 8 November on 10 December 2026, so upcoming webinars could not be confirmed; on 17 December only a stored copy with no dates could be read",
+  "Think Forward Educators events": "events page could only be read as a stored copy from 8 November on 10 December 2026, so upcoming webinars could not be confirmed; on 17 December only a stored copy with no dates could be read; on 24 December 2026 the events page loaded in the shell and listed only a ticketed fundraiser on 6 March 2027; on 26 December 2026 the page listed only ticketed events (fundraiser 6 March 2027, Steve Mastin workshop 10 March 2027); same two ticketed events on 31 December 2026; same two ticketed events on 2 January 2027",
   "Economy of Meaning": "feed did not load on 19 December 2026; answered 429 on 22 December 2026",
-  "Web page reader": "on 22 December 2026 the page-reading helper was refused for every address (a permission request went unanswered), so only the shell could be used"
+  "Web page reader": "on 22 December 2026 the page-reading helper was refused for every address (a permission request went unanswered), so only the shell could be used; refused again on 24 December 2026 (permission requests unanswered); refused again on 26 December 2026; refused again on 29 December 2026; refused again on 31 December 2026; refused again on 2 January 2027",
+  "Learning Difficulties Australia events": "events page read in the shell on 24 December 2026, no current or upcoming events; 403 on 29 December 2026; on 31 December 2026 the page loaded once and listed one event (Understanding and Supporting Students with Learning Difficulties), then answered 403 before its date and price could be read; on 2 January 2027 the page loaded: the one upcoming event (Sharon Vaughn, 5 March 2027) is paid ($30 to $50), so not a free webinar",
+  "Learning Scientists": "feed answered 429 on 26 December 2026; on a second try it loaded, nothing new since 19 November",
+  "Think Forward Educators past webinars": "feed answered 429 on 26 December 2026; the YouTube channel feed showed nothing new"
  },
  "passed_over": [
   {
@@ -1194,23 +1198,219 @@
   {
    "url": "https://www.shanahanonliteracy.com/blog/what-are-the-best-reading-charities-for-2027",
    "why": "Shanahan's yearly list of literacy charities (19 December 2026), not a teaching piece; address not confirmed, match by title"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/getting-pair-talk-right-its-not-that",
+   "why": "BlogAdvent reshare; covers the same pair talk routines as his Student Talk post already in the library"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/lesson-feedback-dont-send-it-dont",
+   "why": "BlogAdvent reshare, opinion on how leaders give lesson observation feedback"
+  },
+  {
+   "url": "https://mutallyassuredinstruction.substack.com/p/making-it-meaningful",
+   "why": "personal reflection built around two books"
+  },
+  {
+   "url": "https://substack.nomoremarking.com/p/why-progress-8-is-great",
+   "why": "commentary on an accountability measure in England"
+  },
+  {
+   "url": "https://fillingthepail.substack.com/p/the-future-belongs-to-dead-languages",
+   "why": "opinion on AI and what children should learn"
+  },
+  {
+   "url": "https://harriettjanetos.substack.com/p/the-people-make-the-post",
+   "why": "personal end of year post"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=umTblnw2hK0",
+   "why": "Teachers Talk Radio panel on school attendance in England, opinion"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=X7LH_0PIXaw",
+   "why": "Teachers Talk Radio opinion panel"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=6r8V3BrY-v8",
+   "why": "Teachers Talk Radio show on improv and mindfulness, not aligned"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AhIvI3GXiK8",
+   "why": "Uncommon Schools staff profile"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=pdQE_B6IevY",
+   "why": "Understood end of year round-up of ADHD descriptions, not a teaching piece"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/revisiting-dylan-wiliams-five-brilliant",
+   "why": "BlogAdvent reshare of a 2019 post linking Wiliam's five strategies to other frameworks; the library already has a guide to the five strategies and many Sherrington posts"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/AHvh1xBzzrM",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/tQ_ql-s1hCk",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/tKv6f7eGVqk",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/XXCj0B4MvGg",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Btb5k1OK9cU",
+   "why": "Understood short clip, personal story"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7VDS_WN-ZC8",
+   "why": "Reading Universe Quick Look, a 90 second cut of the Five Finger Retell lesson proposed in full on 29 December"
+  },
+  {
+   "url": "https://tomsherrington.substack.com/p/modelling-possible-changes-to-gcse",
+   "why": "number crunching on an accountability measure in England"
+  },
+  {
+   "url": "https://nataliewexler.substack.com/p/the-top-10-posts-of-2026",
+   "why": "round-up of the year"
+  },
+  {
+   "url": "https://podcasters.spotify.com/pod/show/kieran-mackle/episodes/We-Thought-We-Had-It-Figured-Out-Term-1-Reflections-with-Shannen-Almond-Doherty-and-Adam-Woodward-e3uupcm",
+   "why": "Thinking Deeply about Primary Education, two teachers' reflections on their term, not a specific practice"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/0DFxdFSeQUM",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/X3rM3iHci58",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/7hlG1WcBarM",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/66r5kCOFuAU",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/hioXSTpd__o",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/dtv9dxziLnE",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/p3eaIltCyL8",
+   "why": "Understood short clip, personal story"
+  },
+  {
+   "url": "https://harriettjanetos.substack.com/p/over-the-river-and-through-the-woods",
+   "why": "tribute to Linnea Ehri made up largely of excerpts from the author's own instructional guide"
+  },
+  {
+   "url": "https://daviddidau.substack.com/p/my-ten-most-read-posts-of-2026",
+   "why": "round-up of the year"
+  },
+  {
+   "url": "https://thenext30years.substack.com/p/the-top-10-most-read-pieces-of-the",
+   "why": "round-up of the year"
+  },
+  {
+   "url": "https://www.wagollteaching.com/p/wagoll-rewind-2026",
+   "why": "round-up of the year"
+  },
+  {
+   "url": "https://www.readthebellringer.com/p/whats-your-big-insight-from-2026",
+   "why": "call for reader responses, not an article"
+  },
+  {
+   "url": "https://www.buzzsprout.com/612361/episodes/20273587-fan-favorite-literacy-as-a-catalyst-for-change-with-ray-james",
+   "why": "Science of Reading podcast rerun of a 2024 school story episode"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/mgHFqPb_xQo",
+   "why": "InnerDrive promotion for a paid conference"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/deNQVDIKJrA",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/yiyu5wPIrbw",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/jVFxT0dCzjM",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/LHpNfX1vw7s",
+   "why": "Uncommon Schools enrolment promotion"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/Wn8FssYyyIk",
+   "why": "Uncommon Schools student news clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/rt8cQJ8JfgY",
+   "why": "Understood short clip for adults at home, not a teaching piece"
+  },
+  {
+   "url": "https://christophersuch.substack.com/p/five-things-i-believe-about-reading",
+   "why": "Christopher Such on five reading practices he backs despite little direct research evidence (tracking text, blending practice, pure sounds, independent reading, wide reading for writing); practical and careful, but by its own account opinion ahead of the evidence, so left out under the tight line on alignment. Mentioned to Jo on 2 January 2027 in case she wants it"
+  },
+  {
+   "url": "https://theeconomyofmeaning.com/2027/01/01/a-new-year-a-simple-wish/",
+   "why": "New Year opinion post"
+  },
+  {
+   "url": "https://reading-roadtrip.castos.com/episodes/s5-bonus-episode-lindsay-kemeny",
+   "why": "Reading Road Trip New Year bonus, a reflective conversation on hopes for literacy teaching in 2027, not a specific practice"
+  },
+  {
+   "url": "https://mutallyassuredinstruction.substack.com/p/my-top-5-least-read-posts-of-2026",
+   "why": "round-up of the year"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/iA_vY_btaRE",
+   "why": "Teachers Talk Radio short clip promoting a trade show"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/vjBaw9p78AQ",
+   "why": "Teachers Talk Radio short clip promoting a trade show"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/YNlKtwCrAoE",
+   "why": "Teachers Talk Radio short clip"
+  },
+  {
+   "url": "https://www.youtube.com/shorts/lGtO-hpU7pk",
+   "why": "Understood short clip for adults at home, not a teaching piece"
   }
  ],
  "held_over": [
   {
    "url": "https://www.youtube.com/watch?v=uSsexJc0nfo",
    "title": "The Reading League: Language Science and Syntax, with Julie Van Dyke (19 November 2026)",
-   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December. On 5 December the page opened and gave its description (Julie Van Dyke with Jessica Toste on her Reading League Journal article) but no running time or transcript. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December. Still blocked on 15 December. Still blocked on 17 December. Still blocked on 19 December. Still blocked on 22 December (YouTube asked for a sign-in)"
+   "why": "looks a good fit for Learn, but YouTube video pages were blocked again on 26 November so it could not be watched or timed. Still blocked on 28 November. Check next run. Still blocked on 1 December. Still blocked on 3 December. On 5 December the page opened and gave its description (Julie Van Dyke with Jessica Toste on her Reading League Journal article) but no running time or transcript. On 8 December the page loaded once without a running time, then answered 429. Still blocked on 10 December. Still blocked on 12 December. Still blocked on 15 December. Still blocked on 17 December. Still blocked on 19 December. Still blocked on 22 December (YouTube asked for a sign-in). Still blocked on 24 December. Still blocked on 26 December. Still blocked on 29 December. Still blocked on 31 December. On 2 January 2027 YouTube asked for a sign-in"
   },
   {
    "url": "https://thinkforwardeducators.org/past-webinars-1/v/ty5c8dym6snk7snhpnyfksjwkkxg7s",
    "title": "Think Forward Educators: Assessing Writing in the Primary Years: Types, Uses and Strategies (15 December 2026)",
-   "why": "Australian webinar that looks a good fit for Learn (Assessment and Writing), but neither the page nor the feed names the presenter or the running time, and YouTube (watch?v=eGpzzGyEIIc) was blocked on 17 December. Check next run. Still blocked on 19 December. Still blocked on 22 December (YouTube asked for a sign-in)"
+   "why": "Australian webinar that looks a good fit for Learn (Assessment and Writing), but neither the page nor the feed names the presenter or the running time, and YouTube (watch?v=eGpzzGyEIIc) was blocked on 17 December. Check next run. Still blocked on 19 December. Still blocked on 22 December (YouTube asked for a sign-in). Still blocked on 24 December. Still blocked on 26 December (the Think Forward page loaded but names no presenter or running time). Still blocked on 29 December. On 31 December the Think Forward page loaded again with no presenter or running time, and YouTube answered 429. On 2 January 2027 YouTube answered 429"
   },
   {
    "url": "https://reachallreaders.com/teaching-literacy-as-an-integrated-science-10-practical-classroom-ideas-with-dr-young-suk-grace-kim-part-3/",
    "title": "Reach All Readers 259: Teaching literacy as an integrated science, 10 practical classroom ideas (Part 3, 21 December 2026)",
-   "why": "final part of the Young-Suk Grace Kim series (Part 2 is in the library); a nine minute solo episode in which Anna Geiger shares ten classroom ideas from Kim's book. reachallreaders.com answered 403 on 22 December so the show notes and transcript could not be read. Check next run; pass over if it is mainly a recap of the book"
+   "why": "final part of the Young-Suk Grace Kim series (Part 2 is in the library); a nine minute solo episode in which Anna Geiger shares ten classroom ideas from Kim's book. reachallreaders.com answered 403 on 22 December so the show notes and transcript could not be read. Check next run; pass over if it is mainly a recap of the book. Still 403 on 24 December, and the Buzzsprout page showed no transcript. Still blocked on 26 December. Still blocked on 29 December. Still blocked on 31 December. Still 403 on 2 January 2027"
   }
  ]
 }
